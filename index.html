@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abu Syarif Abdillah Fikri | Frontend Developer Portfolio</title>
+  <meta name="description" content="Modern personal portfolio for Abu Syarif Abdillah Fikri, a frontend developer building responsive, accessible, and fast websites.">
+  <meta name="keywords" content="frontend developer, web developer, portfolio, html, css, javascript">
+  <meta name="author" content="Abu Syarif Abdillah Fikri">
+  <meta property="og:title" content="Fikri | Frontend Developer">
+  <meta property="og:description" content="Clean, responsive, and professional portfolio website.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.svg">
+  <meta property="og:url" content="https://example.com/">
+  <link rel="canonical" href="https://example.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="loader" aria-label="Loading page"><span></span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Fikri home">Fikri</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-icon">L</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Abu Syarif</h1>
+          <h2><span class="typing-text" data-words="Frontend Developer,UI Designer,JavaScript Enthusiast"></span></h2>
+          <p class="hero-text">I create beautiful, responsive, and accessible websites with HTML, CSS, and JavaScript.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary ripple" href="#projects">View Projects</a>
+            <a class="btn btn-secondary ripple" href="assets/resume.pdf" download>Download Resume</a>
+          </div>
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div><strong data-count="18">0</strong><span>Projects</span></div>
+            <div><strong data-count="12">0</strong><span>Months Learning</span></div>
+            <div><strong data-count="6">0</strong><span>Core Skills</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img src="images/hero.svg" alt="Illustration of a developer workspace" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Building a career through consistent practice.</h2>
+        </div>
+        <div class="about-panel glass reveal">
+          <img src="images/profile.svg" alt="Portrait placeholder for John Doe" loading="lazy">
+          <div>
+            <p>I am a web development learner focused on becoming a professional frontend developer. My learning path includes semantic HTML, modern CSS layout, JavaScript DOM interaction, accessibility, and deployment workflow.</p>
+            <ul class="info-list">
+              <li><strong>Education:</strong> Informatics Student</li>
+              <li><strong>Goal:</strong> Junior Frontend Developer</li>
+              <li><strong>Hobbies:</strong> UI exploration, coding challenges, reading tech blogs</li>
+              <li><strong>Location:</strong> Indonesia</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies I use to build the web.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-percent="95"><span>HTML</span><strong>95%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="90"><span>CSS</span><strong>90%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="85"><span>JavaScript</span><strong>85%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="80"><span>React</span><strong>80%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="88"><span>Responsive Design</span><strong>88%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="82"><span>Accessibility</span><strong>82%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="100"><span>chatgpt</span><strong>100%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="100"><span>codex</span><strong>100%</strong><div class="bar"><i></i></div></article>
+          <article class="skill-card reveal" data-percent="100"><span>AI</span><strong>100%</strong><div class="bar"><i></i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Services</p>
+          <h2>What I can help build.</h2>
+        </div>
+        <div class="card-grid">
+          <article class="service-card reveal"><span>01</span><h3>Web Design</h3><p>Clean layouts, readable hierarchy, and professional visual systems.</p></article>
+          <article class="service-card reveal"><span>02</span><h3>Frontend Development</h3><p>Semantic, maintainable HTML, CSS, and JavaScript implementation.</p></article>
+          <article class="service-card reveal"><span>03</span><h3>Responsive Website</h3><p>Interfaces that work well across phones, tablets, laptops, and desktops.</p></article>
+          <article class="service-card reveal"><span>04</span><h3>UI Improvement</h3><p>Polishing spacing, contrast, interactions, and accessibility details.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="projects">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work and practice projects.</h2>
+        </div>
+        <div class="project-tools reveal">
+          <div class="filter-buttons" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="javascript" type="button">JavaScript</button>
+            <button class="filter-btn" data-filter="design" type="button">Design</button>
+            <button class="filter-btn" data-filter="responsive" type="button">Responsive</button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search project</span>
+            <input type="search" id="projectSearch" placeholder="Search project...">
+          </label>
+        </div>
+        <div class="projects-grid" id="projectGrid">
+          <article class="project-card reveal" data-category="javascript responsive" data-title="Weather App">
+            <img src="images/project1.svg" alt="Weather app dashboard preview" loading="lazy">
+            <div><h3>Weather App</h3><p>Displays weather data with search, icons, and responsive cards.</p><span>HTML CSS JavaScript</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="javascript" data-title="Todo App">
+            <img src="images/project2.svg" alt="Todo application preview" loading="lazy">
+            <div><h3>Todo App</h3><p>Task manager with local storage, filters, and clean interactions.</p><span>JavaScript LocalStorage</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="design responsive" data-title="Landing Page">
+            <img src="images/project3.svg" alt="Landing page preview" loading="lazy">
+            <div><h3>Landing Page</h3><p>Modern product page with strong sections and conversion-focused CTA.</p><span>HTML CSS UI Design</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="javascript design" data-title="Calculator">
+            <img src="images/project4.svg" alt="Calculator app preview" loading="lazy">
+            <div><h3>Calculator</h3><p>Keyboard-friendly calculator with polished buttons and error states.</p><span>HTML CSS JavaScript</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="responsive" data-title="Portfolio Template">
+            <img src="images/project5.svg" alt="Portfolio template preview" loading="lazy">
+            <div><h3>Portfolio Template</h3><p>Reusable portfolio layout with sections, cards, and dark mode.</p><span>Responsive CSS</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="javascript responsive" data-title="Quiz App">
+            <img src="images/project6.svg" alt="Quiz app preview" loading="lazy">
+            <div><h3>Quiz App</h3><p>Interactive quiz with score tracking, feedback, and restart flow.</p><span>JavaScript DOM</span><div class="project-links"><a href="#" class="btn small">View Project</a><a href="#" class="btn small secondary">Source Code</a></div></div>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyProjects" hidden>No projects found.</p>
+      </div>
+    </section>
+
+    <section class="section" id="resume">
+      <div class="container resume-band reveal">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h2>Ready to share my learning journey.</h2>
+          <p>Download the sample resume and replace it later with your real CV.</p>
+        </div>
+        <a class="btn btn-primary ripple" href="assets/resume.pdf" download>Download Resume</a>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="contact">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something useful.</h2>
+          <p>Email: john.doe@example.com<br>Location: Indonesia</p>
+          <div class="socials">
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <form class="contact-form glass reveal" id="contactForm" novalidate>
+          <label>Name<input type="text" name="name" minlength="2" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Subject<input type="text" name="subject" minlength="4" required></label>
+          <label>Message<textarea name="message" rows="5" minlength="10" required></textarea></label>
+          <p class="form-message" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary ripple" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Copyright <span id="year"></span> John Doe. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">Top</button>
+  <script src="js/darkmode.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

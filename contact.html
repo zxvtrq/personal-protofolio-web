@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | John Doe</title>
+  <meta name="description" content="Contact John Doe for frontend development collaboration.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html">JD</a><button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><div class="nav-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a class="active" href="contact.html">Contact</a></div><button class="theme-toggle" type="button" aria-label="Toggle dark mode"><span class="theme-icon">L</span></button></nav></header>
+  <main class="page-main section">
+    <div class="container two-column">
+      <div class="section-heading reveal"><p class="eyebrow">Contact</p><h1>Send a message.</h1><p>This form validates input in the browser. For real email delivery, connect EmailJS or a backend later.</p></div>
+      <form class="contact-form glass reveal" id="contactForm" novalidate><label>Name<input type="text" name="name" minlength="2" required></label><label>Email<input type="email" name="email" required></label><label>Subject<input type="text" name="subject" minlength="4" required></label><label>Message<textarea name="message" rows="5" minlength="10" required></textarea></label><p class="form-message" role="status" aria-live="polite"></p><button class="btn btn-primary" type="submit">Send Message</button></form>
+    </div>
+  </main>
+  <script src="js/darkmode.js"></script><script src="js/animation.js"></script><script src="js/contact.js"></script><script src="js/script.js"></script>
+</body>
+</html>

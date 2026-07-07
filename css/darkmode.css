@@ -1,0 +1,37 @@
+body.dark {
+  --bg: #101418;
+  --surface: #171d23;
+  --surface-soft: #121920;
+  --text: #f3f7fb;
+  --muted: #a9b4c3;
+  --line: #2a3440;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.34);
+}
+
+body.dark .site-header {
+  background: rgba(16, 20, 24, 0.84);
+}
+
+body.dark .glass,
+body.dark .skill-card,
+body.dark .service-card,
+body.dark .project-card,
+body.dark .hero-stats div {
+  background: rgba(23, 29, 35, 0.82);
+  border-color: rgba(67, 79, 92, 0.7);
+}
+
+body.dark .btn-secondary,
+body.dark .btn.secondary,
+body.dark .filter-btn,
+body.dark .search-box input,
+body.dark .contact-form input,
+body.dark .contact-form textarea,
+body.dark .socials a,
+body.dark .theme-toggle,
+body.dark .nav-toggle,
+body.dark .back-to-top {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--line);
+}
